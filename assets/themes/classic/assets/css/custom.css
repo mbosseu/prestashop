@@ -1,0 +1,14 @@
+
+.top-menu a[data-depth="1"],.top-menu a[data-depth="2"] {
+    padding: 0.7rem 2rem 0.5rem 8rem
+}
+.top-menu a.dropdown-submenu {
+    font-weight: 600;
+    font-size: 17px;
+    color: #232323;
+    text-transform: none;
+}
+.top-menu .sub-menu ul[data-depth="1"]>li {
+    float: left;
+    margin: -0.5rem 10rem 0.1rem 10rem;
+}
